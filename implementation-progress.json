@@ -1,0 +1,96 @@
+{
+  "controllers": {
+    "LoginController": {
+      "source_file": "/input/src/Controller/Security/LoginController.php",
+      "implementation_file": "/output/src/login/login.controller.ts",
+      "implemented_at": "2026-03-28T15:39:36.487Z",
+      "implemented_by": "alberto",
+      "verified_at": "2026-03-28T15:39:50.052Z",
+      "tests_passing": 5,
+      "tests_total": 5
+    },
+    "GetTagsListController": {
+      "source_file": "/input/src/Controller/Tag/GetTagsListController.php",
+      "implementation_file": "/output/src/gettagslist/gettagslist.controller.ts",
+      "implemented_at": "2026-03-28T15:41:15.763Z",
+      "implemented_by": "claudio",
+      "verified_at": "2026-03-28T15:41:17.505Z",
+      "tests_passing": 3,
+      "tests_total": 3
+    },
+    "FollowProfileController": {
+      "source_file": "/input/src/Controller/Profile/FollowProfileController.php",
+      "implementation_file": "/output/src/followprofile/followprofile.controller.ts",
+      "implemented_at": "2026-03-28T16:01:41.379Z",
+      "implemented_by": "therese",
+      "verified_at": "2026-03-28T16:01:42.899Z",
+      "tests_passing": 3,
+      "tests_total": 3
+    },
+    "GetProfileController": {
+      "source_file": "/input/src/Controller/Profile/GetProfileController.php",
+      "implementation_file": "/output/src/getprofile/getprofile.controller.ts",
+      "implemented_at": "2026-03-28T16:03:54.573Z",
+      "implemented_by": "balthasar",
+      "verified_at": "2026-03-28T16:03:56.041Z",
+      "tests_passing": 4,
+      "tests_total": 4
+    },
+    "UnfollowProfileController": {
+      "source_file": "/input/src/Controller/Profile/UnfollowProfileController.php",
+      "implementation_file": "/output/src/unfollowprofile/unfollowprofile.controller.ts",
+      "implemented_at": "2026-03-28T16:04:41.651Z",
+      "implemented_by": "elena",
+      "verified_at": "2026-03-28T16:04:43.291Z",
+      "tests_passing": 3,
+      "tests_total": 3
+    },
+    "RegisterController": {
+      "source_file": "/input/src/Controller/Registration/RegisterController.php",
+      "implementation_file": "/output/src/register/register.controller.ts",
+      "implemented_at": "2026-03-28T16:08:49.240Z",
+      "implemented_by": "antoine",
+      "verified_at": "2026-03-28T16:08:51.012Z",
+      "tests_passing": 6,
+      "tests_total": 6
+    }
+  },
+  "entities": {
+    "Tag": {
+      "source_file": "/input/src/Entity/Tag.php",
+      "implementation_file": "/output/src/entities/tag/",
+      "implemented_at": "2026-03-28T15:28:07.497Z",
+      "implemented_by": "pascal",
+      "verified_at": "2026-03-28T15:28:08.040Z",
+      "tests_passing": 4,
+      "tests_total": 4
+    },
+    "User": {
+      "source_file": "/input/src/Entity/User.php",
+      "implementation_file": "/output/src/entities/user/",
+      "implemented_at": "2026-03-28T15:28:54.729Z",
+      "implemented_by": "romain",
+      "verified_at": "2026-03-28T15:28:55.221Z",
+      "tests_passing": 14,
+      "tests_total": 14
+    },
+    "Article": {
+      "source_file": "/input/src/Entity/Article.php",
+      "implementation_file": "/output/src/entities/article/",
+      "implemented_at": "2026-03-28T15:29:33.369Z",
+      "implemented_by": "antoine",
+      "verified_at": "2026-03-28T15:29:33.855Z",
+      "tests_passing": 8,
+      "tests_total": 8
+    },
+    "Comment": {
+      "source_file": "/input/src/Entity/Comment.php",
+      "implementation_file": "/output/src/entities/comment/",
+      "implemented_at": "2026-03-28T15:30:00.558Z",
+      "implemented_by": "gino",
+      "verified_at": "2026-03-28T15:30:01.039Z",
+      "tests_passing": 3,
+      "tests_total": 3
+    }
+  }
+}

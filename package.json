@@ -1,0 +1,36 @@
+{
+  "name": "real-new-world",
+  "version": "0.1.0",
+  "description": "NestJS migration from Symfony RealWorld example app",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.17",
+    "@nestjs/core": "^11.1.17",
+    "@nestjs/platform-express": "^11.1.17",
+    "@nestjs/testing": "^11.1.17",
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^3.0.3",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.1",
+    "jsonwebtoken": "^9.0.3",
+    "prisma": "^5.22.0",
+    "reflect-metadata": "^0.2.2",
+    "supertest": "^7.2.2"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.15.21",
+    "@swc/helpers": "^0.5.20",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^22.10.0",
+    "@types/supertest": "^7.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.2",
+    "unplugin-swc": "^1.5.9",
+    "vitest": "^2.1.8"
+  }
+}

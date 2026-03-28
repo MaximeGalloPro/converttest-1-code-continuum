@@ -1,0 +1,6 @@
+{"ts":1774714131013,"type":"run_started","agentType":"dryer","name":"marcelle"}
+{"ts":1774714131016,"type":"assistant_text","text":"Found 31 source files to analyze"}
+{"ts":1774714131018,"type":"tool_use","tool":"query","input":{"prompt":"Tu es un expert en refactoring et en principes DRY (Don't Repeat Yourself).\n\nAnalyse les fichiers source suivants d'un projet NestJS et identifie:\n\n1. **Code dupliqué** - Blocs de code identiques ou t..."}}
+{"ts":1774714184062,"type":"assistant_text","text":"# Rapport d'analyse DRY — Projet NestJS RealWorld\n\n---\n\n## 🔴 Duplications Critiques\n\n### 1. Constante `JWT_SECRET` définie 4 fois\n\n**Fichiers concernés :**\n- `src/auth/auth.guard.ts` — ligne 8\n- `src/auth/optional-auth.guard.ts` — ligne 7\n- `src/registration/register.service.ts` — ligne 8\n- `src/security/login.service.ts` — ligne 8\n\n**Code dupliqué :**\n```typescript\nconst JWT_SECRET = process.env.JWT_SECRET ?? 'realworld-secret-key'\n```\n\n**Refactoring proposé — `src/common/constants/jwt.constan"}
+{"ts":1774714184658,"type":"assistant_text","text":"Report written to /output/improvements.md"}
+{"ts":1774714184658,"type":"run_completed","status":"success","summary":"Found improvements in 31 files","durationMs":53645}

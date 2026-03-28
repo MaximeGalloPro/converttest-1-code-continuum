@@ -1,0 +1,11 @@
+{
+  "projectName": "real new world",
+  "sourceGitUrl": "https://github.com/slashfan/symfony-realworld-example-app",
+  "targetGitUrl": "git@github.com:MaximeGalloPro/code-continuum.git",
+  "sourceLanguage": "PHP",
+  "sourceFramework": "Symfony",
+  "targetLanguage": "TypeScript",
+  "targetFramework": "NestJS",
+  "sourceBranch": "main",
+  "targetBranch": "main"
+}

@@ -1,7 +1,7 @@
 {
   "projectName": "real new world",
   "sourceGitUrl": "https://github.com/slashfan/symfony-realworld-example-app",
-  "targetGitUrl": "git@github.com:MaximeGalloPro/code-continuum.git",
+  "targetGitUrl": "git@github.com:MaximeGalloPro/converttest-1-code-continuum.git",
   "sourceLanguage": "PHP",
   "sourceFramework": "Symfony",
   "targetLanguage": "TypeScript",

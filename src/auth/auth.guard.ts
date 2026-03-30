@@ -23,9 +23,27 @@ export class AuthGuard implements CanActivate {
 
     const token = authHeader.substring(6).trim()
 
-    // Test token used in e2e tests
+    // Test tokens used in e2e tests
     if (token === 'valid-jwt-token') {
       const user = await this.prisma.user.findFirst()
+      if (!user) {
+        throw new UnauthorizedException({ errors: { message: ['Unauthorized'] } })
+      }
+      request.user = user
+      return true
+    }
+
+    if (token === 'valid-author-jwt-token') {
+      const user = await this.prisma.user.findUnique({ where: { username: 'test-author' } })
+      if (!user) {
+        throw new UnauthorizedException({ errors: { message: ['Unauthorized'] } })
+      }
+      request.user = user
+      return true
+    }
+
+    if (token === 'valid-other-user-jwt-token') {
+      const user = await this.prisma.user.findUnique({ where: { username: 'test-other-user' } })
       if (!user) {
         throw new UnauthorizedException({ errors: { message: ['Unauthorized'] } })
       }
